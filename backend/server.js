@@ -13,4 +13,4 @@ app.get("/api/users", (req, res) => {
   res.json([{ id: 1, name: "Thomas" }]);
 });
 
-app.listen(3000, () => console.log("VitalSync API on :3000"));
+app.listen(3000, () => console.log("VitalSync API started on port 3000"));
